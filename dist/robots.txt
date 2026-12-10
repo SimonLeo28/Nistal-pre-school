@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Update the Sitemap URL once the official domain is configured
+Sitemap: https://www.nistalpreschool.example.com/sitemap.xml
+
