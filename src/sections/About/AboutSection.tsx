@@ -1,4 +1,5 @@
-import { Heart, Compass, Sparkles } from 'lucide-react';
+import { Sparkles, Eye, Target, UserCheck } from 'lucide-react';
+import { schoolConfig } from '../../config/schoolConfig';
 import { ScrollReveal, FloatingElement } from '../../components/Animations/MotionPrimitives';
 
 export function AboutSection() {
@@ -11,8 +12,8 @@ export function AboutSection() {
             <div className="relative mx-auto max-w-lg lg:max-w-none">
               <div className="overflow-hidden rounded-[2.5rem] bg-white p-3 shadow-lg">
                 <img
-                  src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1000&q=80"
-                  alt="Happy preschool child engaged in early childhood learning"
+                  src="/images/school/image17.jpeg"
+                  alt="Children learning and growing at Nistal Pre School, Chellikere"
                   loading="lazy"
                   className="h-[360px] sm:h-[440px] w-full rounded-[2rem] object-cover"
                 />
@@ -26,13 +27,13 @@ export function AboutSection() {
               >
                 <div className="flex items-center gap-3">
                   <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#FFB9A8]/40 text-[#344054]">
-                    <Heart className="h-5 w-5 fill-[#FFB9A8] text-[#344054]" aria-hidden="true" />
+                    <UserCheck className="h-5 w-5 text-[#344054]" aria-hidden="true" />
                   </div>
                   <div>
                     <p className="font-heading text-sm font-extrabold text-[#344054]">
-                      Warm &amp; Caring
+                      Principal
                     </p>
-                    <p className="text-xs text-[#667085]">Child-centered approach</p>
+                    <p className="text-xs text-[#667085]">{schoolConfig.principal}</p>
                   </div>
                 </div>
               </FloatingElement>
@@ -51,41 +52,61 @@ export function AboutSection() {
             </h2>
 
             <p className="mt-5 text-base sm:text-lg leading-relaxed text-[#667085]">
-              The early years of childhood are a magical time of wonder, curiosity, and rapid
-              growth. At Nistal Pre School in Chellikere, Kalyan Nagar, Bengaluru, we believe
-              children learn best when they feel safe, valued, and inspired to ask questions.
+              Started in <strong className="text-[#344054]">{schoolConfig.established}</strong> by{' '}
+              <strong className="text-[#344054]">{schoolConfig.management}</strong>, Nistal Pre
+              School is a private Catholic co-educational preschool in MeghanaPalya, Chellikere,
+              Bengaluru, affiliated with the {schoolConfig.affiliation}.
             </p>
 
             <p className="mt-4 text-base leading-relaxed text-[#667085]">
-              Through thoughtful play, hands-on exploration, storytelling, and creative
-              expression, we nurture each child&apos;s natural curiosity while supporting their
-              social, emotional, and early learning development at their own comfortable pace.
+              {schoolConfig.institutionalObjective}
             </p>
 
-            <div className="mt-8 grid gap-4 sm:grid-cols-2">
-              <div className="rounded-2xl bg-white p-5 shadow-xs border border-[#FFE58A]/50">
-                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#FFE58A]/70 text-[#344054]">
-                  <Compass className="h-5 w-5" aria-hidden="true" />
-                </div>
-                <h3 className="mt-3 font-heading text-lg font-bold text-[#344054]">
-                  Curiosity-Led Discovery
-                </h3>
-                <p className="mt-1 text-sm text-[#667085]">
-                  Encouraging young learners to observe, explore, and enjoy every new milestone.
-                </p>
+            {/* Quick Facts */}
+            <div className="mt-6 grid grid-cols-2 gap-3 text-xs sm:text-sm">
+              <div className="rounded-2xl bg-white px-4 py-3 border border-[#FFE58A]/60">
+                <span className="block text-[#667085]">Established</span>
+                <span className="font-heading font-bold text-[#344054]">
+                  {schoolConfig.established}
+                </span>
               </div>
+              <div className="rounded-2xl bg-white px-4 py-3 border border-[#BDE7F5]/70">
+                <span className="block text-[#667085]">Classes</span>
+                <span className="font-heading font-bold text-[#344054]">
+                  {schoolConfig.gender}
+                </span>
+              </div>
+            </div>
+          </ScrollReveal>
+        </div>
 
-              <div className="rounded-2xl bg-white p-5 shadow-xs border border-[#C9EBD6]/70">
-                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#C9EBD6] text-[#344054]">
-                  <Heart className="h-5 w-5" aria-hidden="true" />
-                </div>
-                <h3 className="mt-3 font-heading text-lg font-bold text-[#344054]">
-                  Gentle Social Growth
-                </h3>
-                <p className="mt-1 text-sm text-[#667085]">
-                  Helping children build friendships, share kindly, and express themselves with confidence.
-                </p>
+        {/* Mission & Vision Cards */}
+        <div className="mt-16 grid gap-6 md:grid-cols-2">
+          <ScrollReveal delay={0.05}>
+            <div className="h-full rounded-[2rem] bg-white p-7 sm:p-8 shadow-xs border border-[#FFE58A]/60">
+              <div className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[#FFE58A]/70 text-[#344054]">
+                <Target className="h-6 w-6" aria-hidden="true" />
               </div>
+              <h3 className="mt-4 font-heading text-2xl font-extrabold text-[#344054]">
+                Our Mission
+              </h3>
+              <p className="mt-3 text-sm sm:text-base leading-relaxed text-[#667085]">
+                {schoolConfig.mission}
+              </p>
+            </div>
+          </ScrollReveal>
+
+          <ScrollReveal delay={0.12}>
+            <div className="h-full rounded-[2rem] bg-white p-7 sm:p-8 shadow-xs border border-[#C9EBD6]/70">
+              <div className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[#C9EBD6] text-[#344054]">
+                <Eye className="h-6 w-6" aria-hidden="true" />
+              </div>
+              <h3 className="mt-4 font-heading text-2xl font-extrabold text-[#344054]">
+                Our Vision
+              </h3>
+              <p className="mt-3 text-sm sm:text-base leading-relaxed text-[#667085]">
+                {schoolConfig.vision}
+              </p>
             </div>
           </ScrollReveal>
         </div>
@@ -93,4 +114,3 @@ export function AboutSection() {
     </section>
   );
 }
-

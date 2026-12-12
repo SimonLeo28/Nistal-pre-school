@@ -6,6 +6,7 @@ import { WhyChooseUsSection } from '../sections/WhyChooseUs/WhyChooseUsSection';
 import { ActivitiesSection } from '../sections/Activities/ActivitiesSection';
 import { GallerySection } from '../sections/Gallery/GallerySection';
 import { AdmissionsCTASection } from '../sections/Admissions/AdmissionsCTASection';
+import { FAQSection } from '../sections/FAQ/FAQSection';
 import { ContactSection } from '../components/Contact/ContactSection';
 import { Footer } from '../components/Footer/Footer';
 
@@ -21,10 +22,10 @@ export function Home() {
         <ActivitiesSection />
         <GallerySection />
         <AdmissionsCTASection />
+        <FAQSection />
         <ContactSection />
       </main>
       <Footer />
     </div>
   );
 }
-

@@ -1,4 +1,5 @@
-import { Sparkles, Star } from 'lucide-react';
+import { Sparkles, Star, GraduationCap } from 'lucide-react';
+import { schoolConfig } from '../../config/schoolConfig';
 import {
   WhatsAppButton,
   CallButton,
@@ -30,12 +31,17 @@ export function AdmissionsCTASection() {
             </FloatingElement>
 
             <div className="relative mx-auto max-w-2xl">
-              <h2 className="font-heading text-3xl font-extrabold tracking-tight text-[#344054] sm:text-4xl lg:text-[2.75rem] lg:leading-tight">
+              <span className="inline-flex items-center gap-2 rounded-full bg-white/90 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-[#344054] shadow-xs">
+                <GraduationCap className="h-4 w-4 text-[#4CAF50]" aria-hidden="true" />
+                {schoolConfig.admissionsStatus} · {schoolConfig.admissionsYear}
+              </span>
+
+              <h2 className="mt-5 font-heading text-3xl font-extrabold tracking-tight text-[#344054] sm:text-4xl lg:text-[2.75rem] lg:leading-tight">
                 Your Child&apos;s Learning Journey Starts Here!
               </h2>
               <p className="mt-4 text-base sm:text-lg leading-relaxed text-[#667085]">
-                Interested in learning more about Nistal Pre School? Connect with us to enquire
-                about admissions and arrange a conversation with our team.
+                {schoolConfig.tagline}. Connect with Nistal Pre School to enquire about admissions
+                for Play Group, Nursery, LKG, and UKG.
               </p>
 
               <div className="mt-9 flex flex-wrap items-start justify-center gap-4">
@@ -50,4 +56,3 @@ export function AdmissionsCTASection() {
     </section>
   );
 }
-

@@ -6,9 +6,8 @@ const activities = [
     title: 'Drawing and Painting',
     description:
       'Children explore colors, shapes, and textures with crayons, brushes, and finger paints—building fine motor skills while expressing their imagination.',
-    image:
-      'https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=900&q=80',
-    alt: 'Preschool child painting with bright watercolors',
+    image: '/images/school/image18.jpeg',
+    alt: 'Drawing and painting activities at Nistal Pre School',
     icon: Paintbrush,
     badgeBg: 'bg-[#FFB9A8]/50',
   },
@@ -16,9 +15,8 @@ const activities = [
     title: 'Music and Dance',
     description:
       'Rhythm, action songs, and joyful movement help little ones develop coordination, listening skills, and pure happiness.',
-    image:
-      'https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80',
-    alt: 'Children enjoying interactive music and movement activities',
+    image: '/images/school/image19.jpeg',
+    alt: 'Music and dance activities at Nistal Pre School',
     icon: Music,
     badgeBg: 'bg-[#FFE58A]/70',
   },
@@ -26,9 +24,8 @@ const activities = [
     title: 'Storytelling',
     description:
       'Interactive picture-book sessions spark curiosity, grow vocabulary, and nurture a lifelong love for listening and reading.',
-    image:
-      'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=900&q=80',
-    alt: 'Young child smiling while exploring a picture book',
+    image: '/images/school/image20.jpeg',
+    alt: 'Storytelling session at Nistal Pre School',
     icon: BookOpenText,
     badgeBg: 'bg-[#BDE7F5]/70',
   },
@@ -36,9 +33,8 @@ const activities = [
     title: 'Educational Games',
     description:
       'Sorting, matching, puzzles, and building blocks introduce early problem-solving and number concepts in a stress-free, playful way.',
-    image:
-      'https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=900&q=80',
-    alt: 'Children playing with colorful wooden educational blocks',
+    image: '/images/school/image21.jpeg',
+    alt: 'Educational games at Nistal Pre School',
     icon: Shapes,
     badgeBg: 'bg-[#C9EBD6]/70',
   },
@@ -46,9 +42,8 @@ const activities = [
     title: 'Arts and Crafts',
     description:
       'Cutting, pasting, and crafting with child-safe materials encourage patience, creativity, and pride in making something by hand.',
-    image:
-      'https://images.unsplash.com/photo-1560785496-3c9d27877182?auto=format&fit=crop&w=900&q=80',
-    alt: 'Bright preschool classroom table set up for arts and crafts',
+    image: '/images/school/image22.jpeg',
+    alt: 'Arts and crafts at Nistal Pre School',
     icon: Scissors,
     badgeBg: 'bg-[#FFE58A]/70',
   },
@@ -56,9 +51,8 @@ const activities = [
     title: 'Outdoor Play',
     description:
       'Fresh air, active movement, and supervised outdoor games support healthy physical growth, teamwork, and joyful energy.',
-    image:
-      'https://images.unsplash.com/photo-1596464716127-f2a82984de30?auto=format&fit=crop&w=900&q=80',
-    alt: 'Children enjoying supervised outdoor play',
+    image: '/images/school/image23.jpeg',
+    alt: 'Outdoor play at Nistal Pre School',
     icon: Sun,
     badgeBg: 'bg-[#C9EBD6]/70',
   },
@@ -130,4 +124,3 @@ export function ActivitiesSection() {
     </section>
   );
 }
-

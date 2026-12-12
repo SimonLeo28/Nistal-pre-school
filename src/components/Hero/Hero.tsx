@@ -1,5 +1,5 @@
 import { motion, useReducedMotion } from 'framer-motion';
-import { MapPin, ArrowDownRight, Sparkles, Star, Cloud, Sun } from 'lucide-react';
+import { MapPin, ArrowDownRight, Sparkles, Star, Cloud, Sun, GraduationCap } from 'lucide-react';
 import { schoolConfig } from '../../config/schoolConfig';
 import { WhatsAppButton } from '../Buttons/ActionButtons';
 import { FloatingElement } from '../Animations/MotionPrimitives';
@@ -61,36 +61,47 @@ export function Hero() {
               initial={shouldReduceMotion ? false : { opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
-              className="inline-flex items-center gap-2 rounded-full bg-[#FFF7E8] border border-[#FFE58A] px-4 py-1.5 text-xs sm:text-sm font-semibold text-[#344054] shadow-xs"
+              className="flex flex-wrap items-center gap-2.5"
             >
-              <MapPin className="h-4 w-4 text-[#FF8A65] shrink-0" aria-hidden="true" />
-              <span>{schoolConfig.localityBadge}</span>
+              <span className="inline-flex items-center gap-2 rounded-full bg-[#FFF7E8] border border-[#FFE58A] px-4 py-1.5 text-xs sm:text-sm font-semibold text-[#344054] shadow-xs">
+                <MapPin className="h-4 w-4 text-[#FF8A65] shrink-0" aria-hidden="true" />
+                <span>{schoolConfig.localityBadge}</span>
+              </span>
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-[#C9EBD6] px-3.5 py-1.5 text-xs font-bold text-[#344054] shadow-xs">
+                <GraduationCap className="h-4 w-4 shrink-0" aria-hidden="true" />
+                <span>
+                  {schoolConfig.admissionsStatus} {schoolConfig.admissionsYear}
+                </span>
+              </span>
             </motion.div>
 
             <motion.h1
               initial={shouldReduceMotion ? false : { opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.1 }}
-              className="mt-6 font-heading text-4xl font-extrabold tracking-tight text-[#344054] sm:text-5xl lg:text-[3.5rem] lg:leading-[1.12]"
+              className="mt-6 font-heading text-4xl font-extrabold tracking-tight text-[#344054] sm:text-5xl lg:text-[3.4rem] lg:leading-[1.12]"
             >
-              Little Steps Today,{' '}
+              Give Your Child a{' '}
               <span className="relative inline-block">
-                <span className="relative z-10">Big Dreams</span>
+                <span className="relative z-10">Beautiful</span>
                 <span
                   className="absolute bottom-1.5 left-0 -z-0 h-3.5 w-full rounded-full bg-[#FFE58A]/80"
                   aria-hidden="true"
                 />
               </span>{' '}
-              Tomorrow!
+              Beginning!
             </motion.h1>
 
             <motion.p
               initial={shouldReduceMotion ? false : { opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              className="mt-6 max-w-xl text-base sm:text-lg leading-relaxed text-[#667085]"
+              className="mt-5 max-w-xl text-base sm:text-lg leading-relaxed text-[#667085]"
             >
-              Welcome to <strong className="font-semibold text-[#344054]">Nistal Pre School</strong> — a place where little minds explore, discover, create and grow.
+              <strong className="font-semibold text-[#344054]">
+                {schoolConfig.tagline}.
+              </strong>{' '}
+              {schoolConfig.shortDescription}
             </motion.p>
 
             <motion.div
@@ -107,13 +118,9 @@ export function Hero() {
                 <ArrowDownRight className="h-5 w-5" aria-hidden="true" />
               </a>
 
-              <WhatsAppButton
-                label="Enquire on WhatsApp"
-                variant="outline"
-              />
+              <WhatsAppButton label="Enquire on WhatsApp" variant="outline" />
             </motion.div>
 
-            {/* Trust-oriented gentle highlights (no fabricated stats) */}
             <motion.div
               initial={shouldReduceMotion ? false : { opacity: 0 }}
               animate={{ opacity: 1 }}
@@ -122,11 +129,11 @@ export function Hero() {
             >
               <span className="inline-flex items-center gap-1.5 rounded-full bg-[#EFFAF3] px-3.5 py-1.5 text-[#344054]">
                 <Sparkles className="h-4 w-4 text-[#4CAF50]" aria-hidden="true" />
-                Play-Based Early Learning
+                Play Group · Nursery · LKG · UKG
               </span>
               <span className="inline-flex items-center gap-1.5 rounded-full bg-[#EEF9FD] px-3.5 py-1.5 text-[#344054]">
                 <Sparkles className="h-4 w-4 text-[#38BDF8]" aria-hidden="true" />
-                Nurturing &amp; Joyful Environment
+                Est. {schoolConfig.established} · {schoolConfig.affiliation}
               </span>
             </motion.div>
           </div>
@@ -139,7 +146,6 @@ export function Hero() {
               transition={{ duration: 0.7, delay: 0.2 }}
               className="relative mx-auto max-w-lg lg:max-w-none"
             >
-              {/* Decorative pastel frame behind main image */}
               <div
                 className="absolute -top-4 -right-4 h-full w-full rounded-[2.5rem] bg-[#FFE58A]/55 -z-10 rotate-2"
                 aria-hidden="true"
@@ -152,8 +158,8 @@ export function Hero() {
               <div className="grid grid-cols-12 gap-4 items-end">
                 <div className="col-span-8 overflow-hidden rounded-[2rem] bg-[#FFF7E8] shadow-lg aspect-[4/5]">
                   <img
-                    src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=1000&q=80"
-                    alt="Children playing and learning with colorful wooden blocks at Nistal Pre School"
+                    src="/images/school/image1.jpeg"
+                    alt="Nistal Pre School students and learning environment"
                     className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
                   />
                 </div>
@@ -161,17 +167,17 @@ export function Hero() {
                 <div className="col-span-4 flex flex-col gap-4">
                   <div className="overflow-hidden rounded-[1.5rem] bg-[#FFF2EE] shadow-md aspect-square">
                     <img
-                      src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=600&q=80"
-                      alt="Preschooler painting with bright watercolors"
+                      src="/images/school/image4.jpeg"
+                      alt="Joyful learning moment at Nistal Pre School"
                       className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
                     />
                   </div>
                   <div className="rounded-[1.5rem] bg-[#C9EBD6] p-4 shadow-md text-center">
                     <p className="font-heading text-sm sm:text-base font-extrabold text-[#344054]">
-                      Curiosity &amp; Joy
+                      Est. {schoolConfig.established}
                     </p>
                     <p className="mt-1 text-xs text-[#344054]/80">
-                      Every day is a new discovery
+                      MPS Sisters, Chellikere
                     </p>
                   </div>
                 </div>
@@ -183,4 +189,3 @@ export function Hero() {
     </section>
   );
 }
-
